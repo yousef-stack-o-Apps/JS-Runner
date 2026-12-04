@@ -84,5 +84,4 @@ JS-Runner will execute the code and display the result. Use it to test variables
 - **The app is missing after installation:** Check the app drawer and home screen. Search for **JS-Runner** in Android Settings under **Apps**.
 - **The app does not prepare correctly:** Confirm that Wi-Fi is enabled, close the app, and reopen it.
 - **First-time setup failed:** Reinstall the `.apk`, keep Wi-Fi enabled, and open the app after installation finishes.
-- **The Run button does not produce a result:** Check the code for missing parentheses, quotation marks, commas, or semicolons.
 - **The app or download is blocked:** Review the Android or Google Play Protect security prompt, and only continue if you trust the source.
