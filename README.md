@@ -77,7 +77,6 @@ Once setup is complete, enter your JavaScript code in the editor. When your code
 
 JS-Runner will execute the code and display the result. Use it to test variables, functions, calculations, and small JavaScript programs while learning.
 
-<img width="1080" height="2400" alt="JS-Runner editor with JavaScript code and the Run button" src="https://github.com/user-attachments/assets/f7e61673-a5ef-49cb-b9c4-3b0f4a9ad4a3" />
 
 ## Troubleshooting
 
